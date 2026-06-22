@@ -1,50 +1,96 @@
-# Welcome to your Expo app 👋
+# Language Learning App – Frontend (React Native)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+This repository contains the frontend application for a mobile language learning system built with React Native.
 
-## Get started
+It is part of a full-stack project connected to a separate Node.js backend API.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## Overview
 
-2. Start the app
+A mobile-first language learning application designed to help users learn vocabulary through structured lessons and progress tracking.
 
-   ```bash
-   npx expo start
-   ```
+The focus of this project is on frontend architecture, UI design, and API integration.
 
-In the output, you'll find options to open the app in a
+This project is currently in development.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Features
 
-## Get a fresh project
+- Vocabulary learning interface
+- Lesson-based structure
+- Progress tracking UI
+- API integration with backend service
+- Reusable component architecture
+- Mobile-first screen design
 
-When you're ready, run:
+---
 
-```bash
-npm run reset-project
-```
+## Tech Stack
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+- React Native
+- JavaScript / TypeScript (if applicable)
+- Expo (if applicable)
+- REST API integration
+- Axios / Fetch API
 
-## Learn more
+---
 
-To learn more about developing your project with Expo, look at the following resources:
+## Architecture Focus
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- Component-based structure
+- Scalable screen-based navigation
+- Separation of UI and data logic
+- API-driven state management approach
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+## Backend Integration
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+This frontend is connected to a separate backend API:
+
+👉 learning-app-backend  
+https://github.com/aysenurozbay/learning-app-backend
+
+---
+
+## UI Design
+
+These screens represent the current design phase of the application.
+
+They reflect the planned user experience and mobile interface structure.
+
+![Design Overview](./assets/screenshots/design.png)
+
+---
+
+## Screenshots
+
+(Add more screens here if available)
+
+Example structure:
+
+![App Design](./assets/screenshots/design.png)
+
+---
+
+## Current Status
+
+This project is currently in development.
+
+- UI structure is defined
+- Backend integration is in progress
+- MVP is not fully completed yet
+
+---
+
+## Purpose
+
+This project was built to practice real-world mobile app development, focusing on frontend architecture, API integration, and product thinking for a language learning application.
+
+---
+
+## Notes
+
+This is a learning-focused and in-progress project. It is not yet production-ready.
