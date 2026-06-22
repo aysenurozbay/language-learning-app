@@ -65,15 +65,6 @@ They reflect the planned user experience and mobile interface structure.
 
 ---
 
-## Screenshots
-
-(Add more screens here if available)
-
-Example structure:
-
-![App Design](./assets/screenshots/design.png)
-
----
 
 ## Current Status
 
